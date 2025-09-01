@@ -51,7 +51,7 @@ This will install dependencies and create the necessary configuration files.
 1. Install required packages:
 
 ```bash
-pip install -r requirements_simple.txt
+pip install -r requirements.txt
 ```
 
 2. Create a `.env` file in the project root:
@@ -64,24 +64,10 @@ Copy the `.env.example` file and fill in your actual API key.
 
 ### Running the Application
 
-#### Command Line Interface
-
-```bash
-python cli_interface_simple.py
-```
-
-Available commands:
-
-- Type your book requests naturally
-- `books` - Show all available books
-- `reset` - Clear conversation history
-- `help` - Show help message
-- `quit` or `exit` - Exit the application
-
 #### Web Interface
 
 ```bash
-streamlit run streamlit_app_simple.py
+streamlit run streamlit_app.py
 ```
 
 The web interface will open in your browser at `http://localhost:8501`
@@ -131,7 +117,6 @@ chatbot/
 ├── book_summaries_dict.py   # Book summaries dictionary
 ├── vector_store.py          # ChromaDB vector store
 ├── chatbot.py              # Main chatbot engine
-├── cli_interface.py        # Command-line interface
 └── streamlit_app.py        # Streamlit web interface
 ```
 
@@ -183,7 +168,6 @@ The system uses:
    - Try the simplified setup: `python setup.py`
    - Install dependencies individually: `pip install openai chromadb streamlit python-dotenv numpy pandas`
    - Check Python version (3.8+ required)
-   - Use the simplified versions (files ending with '\_simple')
 
 ### Getting Help
 
@@ -201,7 +185,6 @@ If you run into problems:
 - RAG implementation for semantic search
 - AI chatbot with OpenAI GPT integration
 - Tool completion with `get_summary_by_title()`
-- CLI interface for command-line usage
 - Streamlit interface for web-based interaction
 - Comprehensive documentation
 

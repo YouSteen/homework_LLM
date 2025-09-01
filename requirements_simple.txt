@@ -1,6 +1,0 @@
-openai
-chromadb
-streamlit
-python-dotenv
-numpy
-pandas
